@@ -18,7 +18,7 @@ Boilerplate Flutter para apps que usam [`archbase_flutter`](https://github.com/e
 
 - Flutter 3.27+
 - Dart 3.6+
-- `archbase_flutter` ^0.5.2
+- `archbase_flutter` ^0.5.3
 
 ## Como usar como starter
 
@@ -127,9 +127,9 @@ flutter build ios --simulator  # iOS Simulator
 
 ## Documentação
 
-- Lib principal: <https://edsonmartins.github.io/archbase-flutter/>
-- CLI: <https://edsonmartins.github.io/archbase-flutter/docs/cli>
-- Templates de tela: <https://edsonmartins.github.io/archbase-flutter/docs/screens/crud>
+- Lib principal: <https://edsonmartins.github.io/archbase-flutter-docs/>
+- CLI: <https://edsonmartins.github.io/archbase-flutter-docs/docs/cli>
+- Templates de tela: <https://edsonmartins.github.io/archbase-flutter-docs/docs/screens/crud>
 
 ## Licença
 
