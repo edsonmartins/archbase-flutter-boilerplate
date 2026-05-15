@@ -1,0 +1,34 @@
+name: archbase_starter
+description: Boilerplate Flutter para apps Archbase — bootstrap, auth, theme controller, splash/login/home/settings, feature CRUD de exemplo e dashboard com chart, prontos pra clonar.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Archbase Flutter — framework principal
+  archbase_flutter: ^0.5.2
+
+  # Ícones usados pelo boilerplate
+  lucide_icons_flutter: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+# Override só para desenvolvimento local — antes do publish do
+# archbase_flutter no pub.dev. Quando estiver lá, este bloco pode ser
+# removido e a dependência acima funciona normalmente.
+dependency_overrides:
+  archbase_flutter:
+    path: ../archbase-flutter
+
+flutter:
+  uses-material-design: true
