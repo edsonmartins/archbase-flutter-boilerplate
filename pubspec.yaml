@@ -13,7 +13,7 @@ dependencies:
   cupertino_icons: ^1.0.8
 
   # Archbase Flutter — framework principal
-  archbase_flutter: ^0.5.3
+  archbase_flutter: ^0.7.0
 
   # Ícones usados pelo boilerplate
   lucide_icons_flutter: ^1.2.0
